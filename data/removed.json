@@ -964,5 +964,65 @@
   "name": "AndroidWXCloudFuncHook",
   "removed": "2026-11-24",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/horizon-rust/horizon",
+  "name": "horizon",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/gonzaloberteri/ygofm-decomp",
+  "name": "Yu-Gi-Oh! Forbidden Memories decomp",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/yodaxtah/jakx-c-kernel-decompiled",
+  "name": "C kernel of Jak X: Combat Racing decomp",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/rkr35/drg",
+  "name": "drg (Deep Rock Galactic)",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/InfantryOnline/Infantry-Online-Server",
+  "name": "Infantry-Online-Server",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/evaa-01/adam",
+  "name": "adam",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Player124413/Sonic-Generations-recomp-android-and-pc-edition",
+  "name": "Sonic Generations (Sonic-Generations-recomp-android-and-pc-edition)",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Player124413/Sonic-Generations-Recomp",
+  "name": "Sonic-Generations-Recomp",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Sxip/critters",
+  "name": "critters",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Hattorius/Tradingview-ticker",
+  "name": "Tradingview-ticker",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
  }
 ]
